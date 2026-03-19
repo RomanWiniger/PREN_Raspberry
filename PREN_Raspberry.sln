@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ETRaspby", "ETRaspby\ETRaspby.csproj", "{87DA2F02-6338-40BF-5BFF-A9A93FB4EAA5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{87DA2F02-6338-40BF-5BFF-A9A93FB4EAA5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{87DA2F02-6338-40BF-5BFF-A9A93FB4EAA5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{87DA2F02-6338-40BF-5BFF-A9A93FB4EAA5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{87DA2F02-6338-40BF-5BFF-A9A93FB4EAA5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {798617B0-9072-4AB8-85A9-B91C408296E6}
+	EndGlobalSection
+EndGlobal
